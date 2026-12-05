@@ -99,7 +99,7 @@ const developer = {
 <!-- 📊 GitHub статистика -->
 <!-- ============================================================ -->
 
-<div>
+<div align="center">
   <h3>📊 GitHub statistics</h3>
   
   <!-- Основная статистика (замена github-readme-stats) -->
