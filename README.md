@@ -101,6 +101,26 @@ const developer = {
 
 <div align="center">
   <h3>📊 GitHub statistics</h3>
-    <img src="https://github-readme-stats.vercel.app/api?username=Sanya481&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&layout=compact" height="165" alt="GitHub Stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanya481&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  
+  <!-- Основная статистика (замена github-readme-stats) -->
+  <img 
+    src="https://github-stats-extended.vercel.app/api?username=Sanya481&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&layout=compact" 
+    height="165" 
+    alt="GitHub Stats" 
+  />
+  
+  <!-- Топ языков (замена github-readme-stats) -->
+  <img 
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sanya481&layout=compact&theme=tokyonight&hide_border=true" 
+    height="165" 
+    alt="Top Languages" 
+  />
+  
+  <br/><br/>
+  
+  <!-- Серия коммитов (github-readme-streak-stats) -->
+  <img 
+    src="https://streak-stats.demolab.com?user=Sanya481&theme=tokyonight&hide_border=true" 
+    alt="GitHub Streak" 
+  />
 </div>
