@@ -99,9 +99,9 @@ const developer = {
 <!-- 📊 GitHub статистика -->
 <!-- ============================================================ -->
 
-<div align="center">
+<div>
   <h3>📊 GitHub statistics</h3>
-  <div>
+  
   <!-- Основная статистика (замена github-readme-stats) -->
   <img 
     src="https://github-stats-extended.vercel.app/api?username=Sanya481&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&layout=compact" 
@@ -115,7 +115,7 @@ const developer = {
     height="165" 
     alt="Top Languages" 
   />
-  </div>
+  
   
   <br/><br/>
   
